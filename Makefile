@@ -1,5 +1,6 @@
 .PHONY: dia1
 .PHONY: dia6
+
 .PHONY: dia7
 
 bin\dia1.exe: Dia1/v1/dia1.cpp
@@ -13,6 +14,12 @@ bin\dia6.exe: Dia6/dia6.cpp
 	g++ -o bin/dia6.exe Dia6/dia6.cpp -I include
 
 dia6: bin\dia6.exe
+
+bin\dia6Hash.exe: Dia6Hash.cpp
+	if not exist bin mkdir bin
+	g++ -o bin/dia6Hash.exe Dia6Hash.cpp -I include
+
+dia6Hash: bin\dia6Hash.exe
 
 bin\dia7.exe: Dia7/dia7.cpp
 	if not exist bin mkdir bin
