@@ -63,7 +63,7 @@ void readFileGraph(string filename, Graph& g, HashTable<vector<int>>& Memoria){
 
 int main(){
     Graph g(1500);
-    HashTable<vector<int>> Memoria(5000);
+    HashTable<vector<int>> Memoria(2999);
     int center = -1;
     try{
         readFileGraph("inputDia6.txt",g, Memoria);
