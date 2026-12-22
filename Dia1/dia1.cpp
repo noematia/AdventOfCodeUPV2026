@@ -8,10 +8,18 @@
 
 using namespace std;
 
+/*@brief boolean compares values of TableEntries a > b
+  @param a first data to compare
+  @param b second data to compare
+  @returns boolean, evaluates to true if a > b*/
 bool compareGreater(const TableEntry<int>& a, const TableEntry<int>& b){
         return a.value > b.value;
 }
 
+/*@brief boolean compares values of TableEntries a < b
+  @param a first data to compare
+  @param b second data to compare
+  @returns boolean, evaluates to true if a < b*/
 bool compareLesser(const TableEntry<int>& a, const TableEntry<int>& b){
         return a.value < b.value;
 }
