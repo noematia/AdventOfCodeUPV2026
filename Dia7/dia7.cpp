@@ -9,6 +9,9 @@
 
 using namespace std;
 
+/*@brief helper function that reads coordinates from a given string
+  @param temp string to read
+  @returns pair<long long, long long> of coordinates*/
 pair<long long, long long> getCoords(const string& temp){
     istringstream iss(temp);
     long long x = 0; long long y = 0;
@@ -17,6 +20,10 @@ pair<long long, long long> getCoords(const string& temp){
     return {x,y};
 }
 
+/*@brief Function that reads input file, evaluates and extracts all nodes, storing them in a pool
+  @param filename name of input file
+  @returns vector<Node*> pool of pointers to BST nodes
+  @throws runtime_error if file couldnt be opened*/
 vector<Node*> readFileTree(string filename){
     ifstream file(filename);
     if(!file.is_open()){
